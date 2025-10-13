@@ -1,0 +1,133 @@
+
+:root {
+  --black: #383838;
+  --grey: #a3a3a3;
+  --grey-light: #c4c4c4;
+  --grey-very-light: #f5f5f5;
+  --bg-green: #72bf44;
+}
+
+
+@font-face {
+    font-family: "Open Sans", sans-serif;
+    src: url('../fonts/OpenSans-Light.woff2') format('woff2'),
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Open Sans", sans-serif;
+    src: url('../fonts/OpenSans-Regular.woff2') format('woff2'),
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Open Sans", sans-serif;
+    src: url('../fonts/OpenSans-SemiBold.woff2') format('woff2'),
+    font-weight: 600;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Open Sans", sans-serif;
+    src: url('../fonts/OpenSans-Bold.woff2') format('woff2'),
+    font-weight: 700; 
+    font-style: normal;
+}
+
+/* ==================General==================== */
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+  min-width: 320px;
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--black);
+}
+
+/* responsive img */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+  text-decoration: none;
+  /* color: var(--black); */
+}
+
+/* ==================General==================== */
+
+
+
+/* ==================Header==================== */
+.header-top {
+  padding: 10px 0;
+  background-color: var(--bg-green);
+}
+
+.header-top-link::before {
+  content: '';
+  display: inline-block;
+  width: 26px;
+  height: 26px;
+  background: url(../icons/delivery.svg) 0 0 / 26px 26px no-repeat;
+  margin-right: 8px;
+  /* margin-bottom: 0;  */
+}
+
+.header-top-link {
+  font-weight: 600;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.header-top-link:hover {
+  color: var(--black);
+}
+
+
+/**************** header-midlle ****************/
+.header-middle {
+  font-size: 13px;
+  font-weight: 400;
+  padding: 10px 0;
+  background-color: var(--grey-very-light);
+}
+.header-middle-links {
+  display: flex;
+  justify-content: flex-end;
+  column-gap: 100px;
+}
+.header-middle-link {
+  color: var(--black);
+  transition: all 0.3s;
+}
+.header-middle-link:hover {
+  color: var(--bg-green);
+}
+.header-middle-link-location::before,
+.header-middle-link-message::before {
+  content: '';
+  display: inline-block;
+  margin-right: 8px;
+  /* margin-bottom: 0;  */
+}
+.header-middle-link-location::before {
+  width: 12px;
+  height: 14px;
+  background: url(../icons/location.svg) 0 0 / 12px 14px no-repeat;
+  margin-bottom: -2px;
+}
+
+.header-middle-link-message::before {
+  width: 12px;
+  height: 12px;
+  background: url(../icons/message.svg) 0 0 / 12px 14px no-repeat;
+}
